@@ -7,6 +7,7 @@
 > 
 > 업데이트 후 NodeRed를 설치합니다
 > `bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)`
+> 
 > <img width="362" alt="11" src="https://user-images.githubusercontent.com/100738591/195051997-56909b7e-7abd-4478-877f-d6483cb4c59f.PNG">
 > 
 > 나오는 두개의 y/n 선택지에 모두 y를 입력 해줍니다.
