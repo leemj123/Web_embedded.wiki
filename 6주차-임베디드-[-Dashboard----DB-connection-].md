@@ -1,3 +1,10 @@
+### DB연결하기 With MariaDB
+*** 
+
+
+
+
+
 ### Node-red Dashboard로 데이터를 시각자료로 받아보자!
 *** 
 > 지난 주차에서 설정해줬던 Node-Red에서 이어보겠습니다.
@@ -64,4 +71,6 @@
 > <img width="357" alt="38" src="https://user-images.githubusercontent.com/100738591/197418248-b5ba9e89-2c7b-4de9-88c9-4909dee1074f.PNG">
 
 
-##DB연결하기 With MariaDB
+
+
+
