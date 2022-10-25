@@ -9,7 +9,8 @@
 *** 
 > 지난 주차에서 설정해줬던 Node-Red에서 이어보겠습니다.
 
-> 1. 대시보드 설치
+1. 대시보드 설치
+> 
 > **Node-Red에 대시보드를 설치해 봅시다.**
 > 
 > **팔렛트관리 탭에서 **
@@ -27,7 +28,8 @@
 > 
 > <img width="476" alt="32" src="https://user-images.githubusercontent.com/100738591/197417094-14b67afb-3ad4-4bf5-91c4-491c85bf919a.PNG">
 > 
-> 2. 온도 대시보드 세팅
+2. 온도 대시보드 세팅
+> 
 > **이제 guage 노드를 세팅해봅시다**
 > 
 > 
@@ -41,7 +43,8 @@
 > <img width="433" alt="34" src="https://user-images.githubusercontent.com/100738591/197417464-24ce8418-2893-42ff-abcb-a7af77d480d5.PNG">
 > 
 
-> 3.습도 부분 설정하기
+3.습도 부분 설정하기
+> 
 > **습도를 표시하기위해 function노드를 추가해줍니다.**
 > 
 > **진행상황!**
