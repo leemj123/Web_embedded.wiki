@@ -1,15 +1,15 @@
-### DB연결하기 With MariaDB
+## DB연결하기 With MariaDB
 *** 
 
 
 
 
 
-### Node-red Dashboard로 데이터를 시각자료로 받아보자!
+## Node-red Dashboard로 데이터를 시각자료로 받아보자!
 *** 
 > 지난 주차에서 설정해줬던 Node-Red에서 이어보겠습니다.
 
-1. 대시보드 설치
+### 대시보드 설치
 > 
 > **Node-Red에 대시보드를 설치해 봅시다.**
 > 
@@ -28,7 +28,7 @@
 > 
 > <img width="476" alt="32" src="https://user-images.githubusercontent.com/100738591/197417094-14b67afb-3ad4-4bf5-91c4-491c85bf919a.PNG">
 > 
-2. 온도 대시보드 세팅
+### 온도 대시보드 세팅
 > 
 > **이제 guage 노드를 세팅해봅시다**
 > 
@@ -43,7 +43,7 @@
 > <img width="433" alt="34" src="https://user-images.githubusercontent.com/100738591/197417464-24ce8418-2893-42ff-abcb-a7af77d480d5.PNG">
 > 
 
-3.습도 부분 설정하기
+### 습도 부분 설정하기
 > 
 > **습도를 표시하기위해 function노드를 추가해줍니다.**
 > 
@@ -63,6 +63,7 @@
 > <img width="406" alt="36" src="https://user-images.githubusercontent.com/100738591/197417951-b933b975-59db-478e-ada5-6034444e2d99.PNG">
 > 
 > **function 노드와 dht11도 연결 시켜주면 완성입니다.**
+### Test
 > **성공적으로 연결되었는지 테스트 해볼까요?**
 >
 > **dashboard 부분의 바로가기처럼 생긴 부분을 눌러주면 됩니다.**
