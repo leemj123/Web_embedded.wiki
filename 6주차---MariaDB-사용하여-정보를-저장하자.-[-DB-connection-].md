@@ -19,7 +19,9 @@
 > 위의 명령어로 DB를 실행시켜줍니다.
 > 이제 접속해봅시다
 > 
-> root 계정으로 접속하려합니다. 비밀번호는 설정해주지 않았기에 공백에 엔터를 눌러 들어가줍니다.
+> root 계정으로 접속하려합니다. 
+> 비밀번호는 설정해주지 않았기에 공백에 엔터를 눌러 들어가줍니다.
+> 
 > `sudo mysql -u root -p`
 > 
 > <img width="400" alt="100" src="https://user-images.githubusercontent.com/100738591/197668467-dd362a37-8ca3-4865-8000-f564a3c344eb.PNG">
@@ -40,16 +42,22 @@
 > 
 > 
 > 새로운 DB 만들어줍니다.
+> 
 > `CREATE DATABASE '만들어줄 DB이름' CHARACTER SET utf8 collate utf8_general_ci;`
 > 
 > <img width="400" alt="300" src="https://user-images.githubusercontent.com/100738591/197670513-b2d037b6-aad9-423e-bf89-02e63a3fabb0.PNG">
 >
 > 만들어 준 계정에 권한을 부여해서 만든 DB에 접속할 수 있도록 설정합니다.
 > * `grant all privileges on DB명.* to '계정명'@'%';` 
+> 
 > -> 계정이 DB의 모든 테이블에 접근가능 권한 부여
+> 
 > * `grant all privileges on *.* to 계정명@'%' identified by '[비밀번호]';` 
+> 
 > -> pi 계정으로 다른 어플로 접근 할때 패스워드를 통해 접근할 수 있도록 해줍니다
+> 
 > * `flush privileges;`
+> 
 > -> 위의 명령어들을 활성화 시켜줍니다.
 > 
 > <img width="400" alt="300" src="https://user-images.githubusercontent.com/100738591/197672157-09f6f023-4629-4efa-baad-c2c50a5ef1d9.PNG">
@@ -58,11 +66,13 @@
 ### 생성한 계정으로 DB에 접속해봅니다.
 *** 
 > ctrl+z 로 디렉토리를 처음으로 돌려줍니다.
+> 
 > `mysql -u 계정명 -p` -> 비밀번호 입력 후 만들어준 계정으로 접속합니다.
 > 
 > <img width="400" alt="47" src="https://user-images.githubusercontent.com/100738591/197734572-5cc5e9c5-8241-4481-a034-5dc0a0193742.PNG">
 > 
 > 위에서 유저와 DB를 연결 시켜 줬었습니다. 확인해볼까요?
+> 
 > `show databases`
 > 
 > <img width="300" alt="100" src="https://user-images.githubusercontent.com/100738591/197736838-2832e84c-e6ff-410d-af4b-df1f008c8095.PNG">
@@ -78,9 +88,11 @@
 > 이제 라즈베리파이의 dht11에서 정보를 받아올 구획을 정의해줘야 합니다.
 > 
 > `CREATE TABLE [테이블 이름](센서 varchar(30), 수집시간 datetime, 온도_c float, 온도_f float, 습도 float);`
+> 
 > 온도_c는 섭씨, 온도_f는 화씨 데이터를 받을 부분입니다.
 > 
 > 테이블이 만들어졌는지 확인해봅시다.
+> 
 > `show tables`
 > 
 > <img width="467" alt="200" src="https://user-images.githubusercontent.com/100738591/197740598-0bd09bc2-a7b9-4a7c-8b81-b5e472dfad1b.PNG">
@@ -93,7 +105,7 @@
 > exit로 디비 종료 후 node-red로 접속해 줍니다.
 > 
 ***
-### 데이터 담기
+### 데이터 받기
 *** 
 > 전 시간에 TimeStamp의 반복 출력을 1초로 해놨었습니다. 5초로 바꿔서 받아봅시다.
 > 
