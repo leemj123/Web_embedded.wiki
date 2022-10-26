@@ -59,5 +59,16 @@
 > * size를 원하는 사이즈로 설정하여 출력 영상의 크기를 조절합니다.
 > 
 > <img width="388" alt="72" src="https://user-images.githubusercontent.com/100738591/197918689-d59bee2d-2efa-40f3-bfbe-04ea6da2035a.PNG">
+> 
+### dashboard가 잘 작동하는지 확인으로 마무리하겠습니다.
+> 대쉬보드로 이동해줍니다.
+> 
+> <img width="254" alt="73" src="https://user-images.githubusercontent.com/100738591/197920958-096cb4bb-56fa-44b2-899d-c39a5d3b5916.PNG">
+> 
+> **잘 작동합니다!.**
+> 
+> <img width="255" alt="74" src="https://user-images.githubusercontent.com/100738591/197921454-0afe4c5b-3326-4bc1-9dae-b4e793a36a07.PNG">
+
+
 
 
