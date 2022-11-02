@@ -31,21 +31,21 @@
 > 
 > `set password for 'root'@'localhost'=password('[비밀번호]');`
 > 
-> <img width="400" alt="300" src="https://user-images.githubusercontent.com/100738591/197668887-e1a4d4ca-3ed2-4410-abeb-16eec63e117d.PNG">
+> <img width="450" alt="300" src="https://user-images.githubusercontent.com/100738591/197668887-e1a4d4ca-3ed2-4410-abeb-16eec63e117d.PNG">
 > 
 > 
 > root는 관리자 계정임으로 다른 계정을 하나 만들어주겠습니다.
 > 
 > `CREATE user '계정명'@'%' IDENTIFIED BY '[패스워드]'`
 > 
-> <img width="400" alt="300" src="https://user-images.githubusercontent.com/100738591/197670006-406cbb01-eedb-4f1c-bdaf-3662462d3765.PNG">
+> <img width="450" alt="300" src="https://user-images.githubusercontent.com/100738591/197670006-406cbb01-eedb-4f1c-bdaf-3662462d3765.PNG">
 > 
 > 
 > 새로운 DB 만들어줍니다.
 > 
 > `CREATE DATABASE '만들어줄 DB이름' CHARACTER SET utf8 collate utf8_general_ci;`
 > 
-> <img width="400" alt="300" src="https://user-images.githubusercontent.com/100738591/197670513-b2d037b6-aad9-423e-bf89-02e63a3fabb0.PNG">
+> <img width="450" alt="300" src="https://user-images.githubusercontent.com/100738591/197670513-b2d037b6-aad9-423e-bf89-02e63a3fabb0.PNG">
 >
 > 만들어 준 계정에 권한을 부여해서 만든 DB에 접속할 수 있도록 설정합니다.
 > * `grant all privileges on DB명.* to '계정명'@'%';` 
@@ -60,7 +60,7 @@
 > 
 > -> 위의 명령어들을 활성화 시켜줍니다.
 > 
-> <img width="400" alt="300" src="https://user-images.githubusercontent.com/100738591/197672157-09f6f023-4629-4efa-baad-c2c50a5ef1d9.PNG">
+> <img width="450" alt="300" src="https://user-images.githubusercontent.com/100738591/197672157-09f6f023-4629-4efa-baad-c2c50a5ef1d9.PNG">
 > 
 *** 
 ### 생성한 계정으로 DB에 접속해봅니다.
@@ -69,13 +69,13 @@
 > 
 > `mysql -u 계정명 -p` -> 비밀번호 입력 후 만들어준 계정으로 접속합니다.
 > 
-> <img width="400" alt="47" src="https://user-images.githubusercontent.com/100738591/197734572-5cc5e9c5-8241-4481-a034-5dc0a0193742.PNG">
+> <img width="450" alt="47" src="https://user-images.githubusercontent.com/100738591/197734572-5cc5e9c5-8241-4481-a034-5dc0a0193742.PNG">
 > 
 > 위에서 유저와 DB를 연결 시켜 줬었습니다. 확인해볼까요?
 > 
 > `show databases`
 > 
-> <img width="300" alt="100" src="https://user-images.githubusercontent.com/100738591/197736838-2832e84c-e6ff-410d-af4b-df1f008c8095.PNG">
+> <img width="450" alt="100" src="https://user-images.githubusercontent.com/100738591/197736838-2832e84c-e6ff-410d-af4b-df1f008c8095.PNG">
 > 
 > dht11이 잘 연결되어있네요!
 *** 
@@ -83,7 +83,7 @@
 *** 
 > dht11 데이터베이스를 지정합니다.
 > 
-> <img width="400" alt="200" src="https://user-images.githubusercontent.com/100738591/197737908-dccde4f2-839d-44ab-adeb-d4bbed5d582e.PNG">
+> <img width="450" alt="200" src="https://user-images.githubusercontent.com/100738591/197737908-dccde4f2-839d-44ab-adeb-d4bbed5d582e.PNG">
 > 
 > 이제 라즈베리파이의 dht11에서 정보를 받아올 구획을 정의해줘야 합니다.
 > 
@@ -99,7 +99,7 @@
 > 
 > 테이블의 Colum들은 `describe dht11_data;` 로 볼 수 있습니다.
 > 
-> <img width="418" alt="51" src="https://user-images.githubusercontent.com/100738591/197741235-61609c3a-c0a5-407d-91b9-50b3be5f9e45.PNG">
+> <img width="450" alt="51" src="https://user-images.githubusercontent.com/100738591/197741235-61609c3a-c0a5-407d-91b9-50b3be5f9e45.PNG">
 > 
 > 이제 데이터를 담을 일만 남았습니다!
 > exit로 디비 종료 후 node-red로 접속해 줍니다.
@@ -113,7 +113,7 @@
 > 
 > 팔렛트 관리에서 
 > 
-> <img width="250" alt="30" src="https://user-images.githubusercontent.com/100738591/197743118-dab18e3f-abe0-4b27-bf81-561cb22991bd.PNG">
+> <img width="350" alt="30" src="https://user-images.githubusercontent.com/100738591/197743118-dab18e3f-abe0-4b27-bf81-561cb22991bd.PNG">
 > 
 > mysql을 사용하기 위해서 노드를 받아줍니다.
 > 
@@ -125,16 +125,16 @@
 > 
 > mysql 노드를 더블클릭하여 세팅해봅시다.
 > 
-> <img width="400" alt="55" src="https://user-images.githubusercontent.com/100738591/197744017-0270ab7b-1063-4704-b24f-0a0b66448c9e.PNG">
+> <img width="450" alt="55" src="https://user-images.githubusercontent.com/100738591/197744017-0270ab7b-1063-4704-b24f-0a0b66448c9e.PNG">
 > 
 > 만들었던 유저 id, 유저 비밀번호, 연결하고싶은 디비이름 순으로 적어줍니다.
 > 
-> <img width="401" alt="56" src="https://user-images.githubusercontent.com/100738591/197749565-1355c02d-0155-4f98-899b-ec45ced6f495.PNG">
+> <img width="450" alt="56" src="https://user-images.githubusercontent.com/100738591/197749565-1355c02d-0155-4f98-899b-ec45ced6f495.PNG">
 > 
 > dht11의 데이터를 DB에 넣기위해 형식을 맞춰줘야 합니다. 
 > function 노드를 꺼내와 형식변환 기능을 갖춰줍니다.
 > 
-> <img width="355" alt="57" src="https://user-images.githubusercontent.com/100738591/197749938-c699428c-d0bc-4d51-92c1-8fb897f013bf.PNG">
+> <img width="450" alt="57" src="https://user-images.githubusercontent.com/100738591/197749938-c699428c-d0bc-4d51-92c1-8fb897f013bf.PNG">
 >
 > function을 수정해줍니다.
 > 
