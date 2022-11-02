@@ -29,11 +29,11 @@
 > **대시보드 그룹지정**
 > `dashboard 메뉴 선택, +tab 클릭, +group 클릭`
 > 
-> <img width="211" alt="33" src="https://user-images.githubusercontent.com/100738591/197417375-4013ef39-87c0-4cbe-a1ea-17ef2f1d2fdd.PNG">
+> <img width="450" alt="33" src="https://user-images.githubusercontent.com/100738591/197417375-4013ef39-87c0-4cbe-a1ea-17ef2f1d2fdd.PNG">
 > 
 > **guage노드를 클릭합니다. 온도 부분부터 설정하겠습니다.**
 > 
-> <img width="433" alt="34" src="https://user-images.githubusercontent.com/100738591/197417464-24ce8418-2893-42ff-abcb-a7af77d480d5.PNG">
+> <img width="450" alt="34" src="https://user-images.githubusercontent.com/100738591/197417464-24ce8418-2893-42ff-abcb-a7af77d480d5.PNG">
 > 
 
 ### 습도 부분 설정하기
@@ -53,7 +53,7 @@
 > 
 > **습도 guage 설정 부분입니다.**
 > 
-> <img width="406" alt="36" src="https://user-images.githubusercontent.com/100738591/197417951-b933b975-59db-478e-ada5-6034444e2d99.PNG">
+> <img width="450" alt="36" src="https://user-images.githubusercontent.com/100738591/197417951-b933b975-59db-478e-ada5-6034444e2d99.PNG">
 > 
 > **function 노드와 dht11도 연결 시켜주면 완성입니다.**
 ### Test
@@ -61,10 +61,10 @@
 >
 > **dashboard 부분의 바로가기처럼 생긴 부분을 눌러주면 됩니다.**
 > 
-> <img width="189" alt="37" src="https://user-images.githubusercontent.com/100738591/197418201-8a641735-bc3a-4774-adec-2cbf9698d017.PNG">
+> <img width="350" alt="37" src="https://user-images.githubusercontent.com/100738591/197418201-8a641735-bc3a-4774-adec-2cbf9698d017.PNG">
 > 
 > **배포하기를 누르면 게이지가 움직이는 것을 볼 수 있습니다!**
 >
-> <img width="357" alt="38" src="https://user-images.githubusercontent.com/100738591/197418248-b5ba9e89-2c7b-4de9-88c9-4909dee1074f.PNG">
+> <img width="450" alt="38" src="https://user-images.githubusercontent.com/100738591/197418248-b5ba9e89-2c7b-4de9-88c9-4909dee1074f.PNG">
 >
 *** 
