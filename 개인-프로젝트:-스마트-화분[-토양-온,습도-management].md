@@ -1,6 +1,6 @@
 # Smart Flowerpot
 ### 개요
-  식물 종류마다 원하는 온도와 물을 줘야하는 시기가 전부 다르기에 종류에 따라 달리 식물에게 최적화된 온도와 습도를 제공해야 한다. 이를 위해 식물에게 사용자가 정의한 온,습도를 항시 제공할 수 있도록 프로그래밍한다.
+  식물 종류마다 원하는 온도와 물을 줘야하는 시기가 전부 다르기에 종류에 따라 달리 식물에게 최적화된 온도와 습도를 제공해야 한다. 이를 위해 식물에게 사용자가 정의한 온,습도를 항시 제공할 수 있도록 계획.
 ### 시스템 설계도
 ***
 **구성품**
@@ -14,7 +14,7 @@
 
 **구상도**
 
-<img width="295" alt="기말 구상도" src="https://user-images.githubusercontent.com/100738591/199339763-4c4601d1-47ff-41b4-8db4-919b587807e0.PNG">
+<img width="600" alt="기말 구상도" src="https://user-images.githubusercontent.com/100738591/201868417-8d551277-5810-4307-937f-200ea8162603.PNG">
 
 
 **기술 설계도**
@@ -24,7 +24,6 @@
 * 10'C 미만시 usb발열포트 켜짐
 
 
-
-![기말 구상도2](https://user-images.githubusercontent.com/100738591/199344342-e083204f-4a9d-4e25-8dfc-7ed13f465ffa.PNG)
+<img width="600" alt="기말 구상도 2" src="https://user-images.githubusercontent.com/100738591/201885615-28f6194d-4537-4bd1-8ff4-5e697159fba6.PNG">
 
 
