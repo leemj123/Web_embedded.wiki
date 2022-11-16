@@ -9,12 +9,14 @@
 * 온도센서 [DHT11]
 * Usb 발열패드
 * 토양수분센서 [YL69]
-* Led 적색등 
+* Led 적색등
+* 카메라 블루투스 연결 및 시간별 저장
 
 
 **구상도**
 
-<img width="600" alt="기말 구상도" src="https://user-images.githubusercontent.com/100738591/201868417-8d551277-5810-4307-937f-200ea8162603.PNG">
+<img width="600" alt="기말 구상도" src="https://user-images.githubusercontent.com/100738591/202093862-f11cbcc5-b306-4672-8480-fbe0d2c69833.PNG">
+
 
 
 **기술 설계도**
