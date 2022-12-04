@@ -6,11 +6,10 @@
 **구성품**
 * 식물과 화분
 * Raspberry-pi 4
-* 온도센서 [DHT11]
-* Usb 발열패드
-* 토양수분센서 [YL69]
-* Led 적색등
-* 카메라 블루투스 연결 및 시간별 저장
+<img width="357" alt="1-2" src="https://user-images.githubusercontent.com/100738591/204546948-55e8661c-164f-449e-9d0e-879f36693660.PNG">
+
+
+* USB 카메라
 
 
 **구상도**
