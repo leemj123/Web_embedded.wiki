@@ -1,13 +1,7 @@
 # 개인프로젝트 : Smart FLowerpot
-## 1주차
 
-### 사용 부품
-> * 부품 목록은 아래와 같습니다.
->  
-> <img width="357" alt="1-2" src="https://user-images.githubusercontent.com/100738591/204546948-55e8661c-164f-449e-9d0e-879f36693660.PNG">
-> 
 *** 
-### 토양 수분 센서와 Raspberry pi 연결하기
+## 토양 수분 센서와 Raspberry pi 연결하기
 >
 > * YL-69 특성
 > 
@@ -27,6 +21,76 @@
 > 
 > <img width="500" alt="1-1" src="https://user-images.githubusercontent.com/100738591/204543403-f0ab1b4d-58d5-4510-a331-c6e113e223ac.PNG">
 > 
-> 실행소스는 맨아래의 코드를 적용합니다
+> 회로도 추가 사진입니다.
+> 
+> ![as](https://user-images.githubusercontent.com/100738591/206678894-6ff3c209-c2ce-4e66-84d2-318e8dd73291.png)
+> 
+> 이제 잘 작동시킬 코드를 만들어줄 차례입니다!
+> 라즈베리파이에 새로운 .py 확장자 파일을 만들어줍니다.
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/206683129-deed053d-fb07-4a93-b2f1-54db12e8c755.png)
 > 
 > 
+> 실행소스를 넣어줍니다.
+> 
+<pre>
+<code>
+#실행소스코드
+import RPi.GPIO as GPIO
+import time
+import spidev
+
+GPIO.setmode(GPIO.BCM)
+DIGIT=23
+GPIO.setp(DIGIT, GPIO.IN)
+spi=spidev.SpiDev()
+spi.open(0,0)
+spi.max_speed_ hz=500000
+
+#ADC로 변환된 값을 가져오는 함수
+def read_spi_adc(adcChannel):
+   adcValue=0
+   buff =spi.xfer2([1, (8+ adechannel)<<4,0])
+   adcValue = ((bum[1]&3)<<8)+buff[2]
+   return adcValue
+try:
+  while True:
+    adcValue=read_spi_adc(0)
+    print("토양수분: %d" %(adcValue))
+    digit_val=GPIO.input(DIGIT)
+    print("Digit Value : %d"%(digit_val))
+    time.sleep(1)
+finally:
+  GPIO.cleanup()
+  spi.close()
+</code>
+</pre>
+> 
+> 🔴 spidev를 제대로 인식하지 못해 오류가 발생할 수 있습니다.
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/206684754-5fea7cfb-ea4c-4b29-a47c-ad23379d9ffe.png)
+> 
+> **오류해결**
+> spidev 라이브러리를 사용하기 위해 설치확인 & 설정이 필요합니다.
+> 
+> 설치 확인 명령어 ⏩ `pip3 show spidev`
+> 
+> 설치 명령어 ⏩ `sudo pip3 install --upgrade spidev`
+> 
+> 설치 완료되어 했다면 ⏩ `sudo raspi-config`
+> 
+> 3번 interface Options에서 
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/206685987-9e8d589e-3a15-4fcb-8df8-95c8527283c3.png)
+> 
+> SPI ⏩ Yes 를 통해 Enable로 바꿔줍니다.
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/206686304-6f698b9d-52f6-4ef5-b976-1134d237794f.png)
+> 
+***
+> 데이터가 정상 출력됩니다.
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/206686484-fbd0b5c5-b998-400e-b5b8-0eb6074e1450.png)
+
+
+
