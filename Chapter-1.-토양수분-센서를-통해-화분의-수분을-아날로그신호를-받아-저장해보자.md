@@ -90,7 +90,7 @@ finally:
 ***
 > 데이터가 정상 출력됩니다.
 > 
-> ![image](https://user-images.githubusercontent.com/100738591/207326539-c5f659ab-c7ce-43e1-886a-f08ccfa96d3a.png)
+> ![image](https://user-images.githubusercontent.com/100738591/207326920-d295d955-2e44-4f52-aaea-677b6f715aba.png)
 
 
 
