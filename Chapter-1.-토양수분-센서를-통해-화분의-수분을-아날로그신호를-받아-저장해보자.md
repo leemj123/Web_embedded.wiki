@@ -42,7 +42,7 @@ import spidev
 
 GPIO.setmode(GPIO.BCM)
 DIGIT=23
-GPIO.setp(DIGIT, GPIO.IN)
+GPIO.setup(DIGIT, GPIO.IN)
 spi=spidev.SpiDev()
 spi.open(0,0)
 spi.max_speed_ hz=500000
