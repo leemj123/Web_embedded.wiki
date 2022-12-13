@@ -1,0 +1,74 @@
+## 개인프로젝트 : Smart Flowerpot
+*** 
+### 토양수분 센서 아날로그 값으로 LED 제어하기
+> 아래의 회로도를 참고합니다. 
+> 
+> ![그림1](https://user-images.githubusercontent.com/100738591/207332678-9862545d-e14f-4a55-b64f-363a800f00fc.png)
+> 
+> GND - 14번 핀 / GPIO 23 - 16번 핀으로 설정합니다.
+> 
+> 실제 회로도 입니다.
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/207335732-5052ccfc-6760-4750-8025-742c19f89d50.png)
+> ***  
+> 만들었던 YL69 파일에 코드를 추가하겠습니다.
+> 
+> -
+> 
+> 코드 전체 입니다. 추가된 부분은 주석으로 표시되었습니다.
+> 
+<pre>
+<code>
+#실행소스코드
+import RPi.GPIO as GPIO
+import time
+import spidev
+
+#--------추가 -------
+GPIO.setwarnings(False)
+---------------------
+GPIO.setmode(GPIO.BCM)
+DIGIT=23
+GPIO.setup(DIGIT, GPIO.IN)
+#--------추가 -------
+GPIO.setup(DIGIT, GPIO.OUT)
+---------------------
+spi=spidev.SpiDev()
+spi.open(0,0)
+spi.max_speed_ hz=500000
+
+#ADC로 변환된 값을 가져오는 함수
+def read_spi_adc(adcChannel):
+   adcValue=0
+   buff =spi.xfer2([1, (8+ adechannel)<<4,0])
+   adcValue = ((bum[1]&3)<<8)+buff[2]
+   return adcValue
+try:
+  while True:
+    adcValue=read_spi_adc(0)
+    print("토양수분: %d" %(adcValue))
+    digit_val=GPIO.input(DIGIT)
+    print("Digit Value : %d"%(digit_val))
+    time.sleep(1)
+#--------추가 ------- 껏다가 켜지도
+    if adcValue > 800:
+        GPIO.output(23,False)
+        time.sleep(2)
+        GPIO.output(23,True)
+        time.sleep(2)
+---------------------
+finally:
+  GPIO.cleanup()
+  spi.close()
+</code>
+</pre>
+> 
+> 성공!
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/207339759-99050693-49f3-4f27-97d3-acaf8f26ab1e.png)
+
+
+
+
+
+
