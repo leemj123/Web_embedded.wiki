@@ -50,8 +50,8 @@ try:
     digit_val=GPIO.input(DIGIT)
     print("Digit Value : %d"%(digit_val))
     time.sleep(1)
-#--------추가 ------- 껏다가 켜지도
-    if adcValue > 800:
+#--------추가 ------- 켜졌다 꺼지도록
+    if adcValue > 800: #1024 (수분 0%) ~ 0 (수분 100%) 사이로 조절 가능
         GPIO.output(23,False)
         time.sleep(2)
         GPIO.output(23,True)
