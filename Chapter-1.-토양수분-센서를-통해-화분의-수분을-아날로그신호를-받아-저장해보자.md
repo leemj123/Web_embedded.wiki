@@ -19,9 +19,9 @@
 > 
 > * 아래 회로도를 따라 연결합니다.
 > 
-> <img width="500" alt="1-1" src="https://user-images.githubusercontent.com/100738591/204543403-f0ab1b4d-58d5-4510-a331-c6e113e223ac.PNG">
+> ![image](https://user-images.githubusercontent.com/100738591/208410246-7b0989bd-31a1-4323-87e9-fd29d485e3d5.png)
 > 
-> 회로도 추가 사진입니다.
+> 회로 실 사진입니다.
 > 
 > ![as](https://user-images.githubusercontent.com/100738591/206678894-6ff3c209-c2ce-4e66-84d2-318e8dd73291.png)
 > 
