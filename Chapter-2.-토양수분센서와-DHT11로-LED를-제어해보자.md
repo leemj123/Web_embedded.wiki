@@ -45,12 +45,14 @@ def read_spi_adc(adcChannel):
    return adcValue
 try:
   while True:
+    #YL69 Control---------------------
     adcValue=read_spi_adc(0)
     print("토양수분: %d" %(adcValue))
     digit_val=GPIO.input(DIGIT)
     print("Digit Value : %d"%(digit_val))
     time.sleep(1)
 #--------추가 ------- 켜졌다 꺼지도록
+    #LED Control-----------------------
     if adcValue > 800: 수분이 적으면 (최대 1024)
         GPIO.output(23,False) # ON
         time.sleep(2)
