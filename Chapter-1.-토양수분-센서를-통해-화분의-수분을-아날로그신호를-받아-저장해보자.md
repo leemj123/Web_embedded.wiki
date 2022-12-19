@@ -7,9 +7,9 @@
 > 
 > <img width="300" alt="1-3" src="https://user-images.githubusercontent.com/100738591/204548350-d82faf22-15e3-4b6b-abba-cb84e10c5e57.PNG">
 > 
-> > VCC : 3.3V ~ 5V 사이에 전압 연결
+> > VCC : 3.3V ~ 5V 사이에 전압 연결, 2 pin 연결
 > > 
-> > GND : GND 연결
+> > GND : 6 pin으로 연결
 > > 
 > > DO : 수분의 양의 따라 1,0 두가지 값을 출력하며 가변저항을 이용해여 감도를 조절할 수 있습니다.
 > > 
