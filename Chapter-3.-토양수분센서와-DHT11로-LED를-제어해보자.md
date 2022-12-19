@@ -3,7 +3,7 @@
 ### 토양수분 센서 아날로그 값으로 LED 제어하기
 > 아래의 회로도를 참고합니다. 
 > 
-> ![그림1](https://user-images.githubusercontent.com/100738591/207332678-9862545d-e14f-4a55-b64f-363a800f00fc.png)
+> ![image](https://user-images.githubusercontent.com/100738591/208421088-8970aa6f-3216-44c3-a738-606463996f80.png)
 > 
 > GPIO 23 - 16번 핀으로 설정합니다. (GND는 YL69에서 가져왔기 때문에 설정 안해줘도 됩니다.)
 > 
