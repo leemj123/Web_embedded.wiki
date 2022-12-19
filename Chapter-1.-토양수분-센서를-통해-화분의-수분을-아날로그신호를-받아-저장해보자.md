@@ -25,7 +25,7 @@
 > 
 > ![as](https://user-images.githubusercontent.com/100738591/206678894-6ff3c209-c2ce-4e66-84d2-318e8dd73291.png)
 > 
-> 이제 잘 작동시킬 코드를 만들어줄 차례입니다!
+> 이제 이것을 작동시킬 코드를 만들어줄 차례입니다!
 > 라즈베리파이에 새로운 .py 확장자 파일을 만들어줍니다.
 > 
 > ![image](https://user-images.githubusercontent.com/100738591/206683129-deed053d-fb07-4a93-b2f1-54db12e8c755.png)
