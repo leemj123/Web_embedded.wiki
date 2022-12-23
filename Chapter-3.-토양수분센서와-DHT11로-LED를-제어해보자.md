@@ -39,7 +39,7 @@ GPIO.setup(DIGIT, GPIO.OUT)
 
 spi=spidev.SpiDev()
 spi.open(0,0)
-spi.max_speed_ hz=500000
+spi.max_speed_hz=500000
 
 
 def read_spi_adc(adcChannel):
@@ -62,7 +62,7 @@ try:
         )
     
     #LED Control-----------------------
-    if adcValue > 800 || temperature < 10:
+    if adcValue > 800 or temperature < 10:
         GPIO.output(23,False) # ON
         time.sleep(2)
     else :
