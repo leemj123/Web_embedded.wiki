@@ -15,29 +15,33 @@
 > 
 > -
 > 
-> 코드 전체 입니다. 추가된 부분은 주석으로 표시되었습니다.
+> 코드 전체 입니다.
 > 
 <pre>
 <code>
 #실행소스코드
+
 import RPi.GPIO as GPIO
 import time
 import spidev
 
-#--------추가 -------
+import adafriut_dht
+import board
+
+
 GPIO.setwarnings(False)
----------------------
 GPIO.setmode(GPIO.BCM)
+
+mydht = adafruit_dht.DHT11(board.D20)
 DIGIT=23
 GPIO.setup(DIGIT, GPIO.IN)
-#--------추가 -------
 GPIO.setup(DIGIT, GPIO.OUT)
----------------------
+
 spi=spidev.SpiDev()
 spi.open(0,0)
 spi.max_speed_ hz=500000
 
-#ADC로 변환된 값을 가져오는 함수
+
 def read_spi_adc(adcChannel):
    adcValue=0
    buff =spi.xfer2([1, (8+ adechannel)<<4,0])
@@ -47,24 +51,30 @@ try:
   while True:
     #YL69 Control---------------------
     adcValue=read_spi_adc(0)
-    print("토양수분: %d" %(adcValue))
+    print("Soil: %d" %(adcValue))
     digit_val=GPIO.input(DIGIT)
     print("Digit Value : %d"%(digit_val))
-    time.sleep(1)
-#--------추가 ------- 켜졌다 꺼지도록
+    
+    #dht11 Control--------------------
+    temperature = dhtDevice.temperature
+        print(
+            "{:.1f} C   % ".format(temperature)
+        )
+    
     #LED Control-----------------------
-    if adcValue > 800: 수분이 적으면 (최대 1024)
+    if adcValue > 800 || temperature < 10:
         GPIO.output(23,False) # ON
         time.sleep(2)
     else :
         GPIO.output(23,True) # OFF
         time.sleep(2)
----------------------
+
 finally:
   GPIO.cleanup()
   spi.close()
 </code>
 </pre>
+> 
 > 
 > 성공!
 > 
