@@ -33,7 +33,7 @@ GPIO.setwarnings(False)
 GPIO.setmode(GPIO.BCM)
 
 #--------추가 -------
-mydht11 = adafruit_dht.DHT22(board.D20, use_pulseio=False)
+mydht = adafruit_dht.DHT11(board.D20)
 #--------------------
 
 DIGIT=23
@@ -59,21 +59,9 @@ try:
     print("Digit Value : %d"%(digit_val))
     
 #--------추가 -------
-      #DHT11 Control
-    temperature_c = mydht11.temperature # 섭씨 온도
-    temperature_f = temperature_c * (9 / 5) + 32 # 화씨 온도
-    humidity = mydht11.humidity # 습도
-    print(
-        "Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(
-            temperature_f, temperature_c, humidity
-         )
-    )
-except RuntimeError as error:
-    print(error.args[0])
-    time.sleep(2.0)
-except Exception as error:
-    mydht11.exit()
-    raise error
+      #dht11 Control--------------------
+    temperature = dhtDevice.temperature
+    print( "{:.1f} C   % ".format(temperature) )
 #--------------------
 
 finally:
