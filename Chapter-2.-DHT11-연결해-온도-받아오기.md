@@ -76,4 +76,6 @@ finally:
 </code>
 </pre>
 > 
-> 실제 
+> 성공된 출력 이미지
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/209305622-25c467e3-cc98-4b9e-818b-d61c0851a97f.png)
