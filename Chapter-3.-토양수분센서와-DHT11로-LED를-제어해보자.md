@@ -58,11 +58,11 @@ try:
     #dht11 Control--------------------
     temperature = dhtDevice.temperature
         print(
-            "{:.1f} C   % ".format(temperature)
+            "{:.1f} C   % ".format(temperature) # 습도는 불필요합니다.
         )
     
     #LED Control-----------------------
-    if adcValue > 800 or temperature < 10:
+    if adcValue > 800 or temperature < 10: # 800이상으로 토양수분이 부족하거나, 10도 미만으로 떨어지면 LED가 켜집니다. 
         GPIO.output(23,False) # ON
         time.sleep(2)
     else :
