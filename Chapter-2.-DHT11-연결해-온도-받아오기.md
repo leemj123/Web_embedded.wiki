@@ -16,6 +16,11 @@
 > 
 > ![image](https://user-images.githubusercontent.com/100738591/208413004-b37245a7-a878-4e78-99d6-b33b5e69775e.png)
 > 
+> 
+> 실 회로도 사진입니다.
+> 
+> ![image](https://user-images.githubusercontent.com/100738591/209303463-e3923043-d51d-43d0-b6f8-fc7da1aa9a94.png)
+> 
  *** 
 > 기존 파일에 코드를 추가해주겠습니다.
 > 
