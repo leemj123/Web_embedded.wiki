@@ -68,6 +68,7 @@ try:
     temperature = dhtDevice.temperature
     print( "{:.1f} C   % ".format(temperature) )
 #--------------------
+    time.sleep(2)
 
 finally:
   GPIO.cleanup()
