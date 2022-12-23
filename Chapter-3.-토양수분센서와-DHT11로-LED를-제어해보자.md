@@ -9,7 +9,7 @@
 > 
 > 실제 회로도 입니다.
 > 
-> ![image](https://user-images.githubusercontent.com/100738591/207335732-5052ccfc-6760-4750-8025-742c19f89d50.png)
+> ![image](https://user-images.githubusercontent.com/100738591/209301624-3c1b55c7-cb8b-4c6d-8406-63af3fd2a5e4.png)
 > ***  
 > 만들었던 YL69 파일에 코드를 추가하겠습니다.
 > 
@@ -76,9 +76,7 @@ finally:
 </pre>
 > 
 > 
-> 성공!
-> 
-> ![image](https://user-images.githubusercontent.com/100738591/209301624-3c1b55c7-cb8b-4c6d-8406-63af3fd2a5e4.png)
+
 
 
 
